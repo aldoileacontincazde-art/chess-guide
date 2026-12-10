@@ -1,0 +1,192 @@
+/* general - culori, text, latime si subsol */
+body {
+    margin: 0;
+    background-color: #171c1a;
+    color: #f8f3e5;
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+}
+
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+footer {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 15px 0;
+    border-bottom: 1px solid #34433b;
+    margin-top: 25px;
+    text-align: center;
+}
+header { 
+    padding: 15px 0; 
+    border-bottom: 1px solid #34433b; 
+}
+a { color: #f8f3e5; 
+    text-decoration: none; 
+}
+h1 { 
+    font-size: 38px; margin: 10px 0; 
+}
+small { 
+    color: #a9dfb2;
+}
+
+/* antet si meniu - toate paginile */
+.text-verde { 
+    color: #a9dfb2; 
+}
+.marca-site {
+    display: inline-block;
+    margin-left: 20px;
+    font-size: 20px;
+}
+.continut-antet {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+.logo-site {
+    width: 50px;
+    height: 50px;
+    vertical-align: middle;
+}
+.link-meniu {
+    display: inline-block;
+    padding: 8px 12px;
+    margin: 2px;
+    border-radius: 8px;
+    background-color: #31734d;
+}
+.link-meniu:hover { 
+    background-color: #265e3e; 
+}
+
+/* butoane si casete - stiluri comune */
+.buton {
+    display: inline-block;
+    padding: 8px 12px;
+    margin: 2px;
+    border-radius: 8px;
+    background-color: #31734d;
+}
+.buton:hover { 
+    background-color: #265e3e; 
+}
+.caseta {
+    background-color: #202824;
+    padding: 15px;
+    border: 1px solid #34433b;
+    border-radius: 10px;
+    margin: 10px 0;
+}
+.caseta-link:hover { 
+    background-color: #265e3e; 
+}
+.caseta-in-grup {
+    display: inline-block;
+    vertical-align: top;
+    width: 100%;
+    max-width: 430px;
+    margin: 6px;
+}
+.caseta-link { 
+    max-width: 280px; 
+}
+
+/* tabla de sah - imaginea folosita pe acasa si reguli */
+.imagine-tabla {
+    margin: 0 auto;
+    display: block;
+    width: 260px;
+    max-width: 100%;
+}
+
+/* stiluri comune pentru paginile de lectie */
+.simbol-lectie { 
+    font-size: 44px; 
+    color: #a9dfb2; }
+.continut-lectie { text-align: center; 
+}
+.introducere-lectie { 
+    max-width: 700px;
+     margin: 10px auto; 
+    }
+.grup-casete-lectie { 
+    margin: 20px auto; 
+}
+.caseta-lectie { 
+    text-align: left; 
+}
+.buton-lectie { 
+    margin: 15px auto; 
+}
+
+/* pagina 1 - acasa */
+.introducere-acasa { 
+    padding: 30px 0; 
+}
+.text-acasa {
+    display: inline-block;
+    width: 100%;
+    max-width: 470px;
+    vertical-align: middle;
+}
+.tabla-sah {
+    display: inline-block;
+    vertical-align: middle;
+    margin: 10px 20px 10px 0;
+    max-width: 90%;
+}
+.imagine-tabla-acasa { 
+    width: 320px; 
+}
+
+/* pagina 2 - reguli */
+.casete-reguli {
+    display: block;
+    width: 100%;
+    max-width: 760px;
+    margin: 15px auto;
+}
+.text-tabla-reguli {
+    display: inline-block;
+    vertical-align: middle;
+    max-width: 390px;
+}
+
+/* pagina 3 - piese */
+.caseta-piesa {
+    max-width: 265px;
+    min-height: 360px;
+}
+
+/* pagina 4 - deschideri */
+.caseta-deschidere { 
+    min-height: 220px;
+}
+
+/* Pagina 5 - tactici */
+.caseta-tactica { 
+    max-width: 265px;
+    min-height: 480px;
+}
+
+/* pagina 6 - sah-mat */
+.grup-sah-mat { 
+    max-width: 960px;
+}
+.caseta-sah-mat { 
+    max-width: 365px; 
+    min-height: 235px; 
+}
+
+/* pagina 7 - istorie */
+.cronologie { 
+    border-left: 2px solid #568266;
+    padding-left: 15px;
+}
